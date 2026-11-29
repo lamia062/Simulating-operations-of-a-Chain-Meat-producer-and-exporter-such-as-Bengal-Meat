@@ -1,5 +1,6 @@
-package com.example.forcopy;
+package com.example.forcopy.pritha.DistributionManager;
 
+import com.example.utils.SceneSwitcher;
 import javafx.event.ActionEvent;
 import javafx.scene.layout.BorderPane;
 
