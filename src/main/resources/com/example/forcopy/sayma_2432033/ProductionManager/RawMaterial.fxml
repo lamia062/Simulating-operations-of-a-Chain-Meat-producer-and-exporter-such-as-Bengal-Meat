@@ -8,7 +8,6 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Text?>
 
-
 <AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.forcopy.Sayma_2432033.ProductionManager.RawMaterialController">
    <children>
       <ComboBox fx:id="selectedBatchCMB" layoutX="130.0" layoutY="63.0" prefWidth="150.0" />
@@ -22,14 +21,14 @@
       <Text layoutX="328.0" layoutY="80.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Allocation Quantity" />
       <Text layoutX="320.0" layoutY="38.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Available Quantity" />
       <Text layoutX="67.0" layoutY="38.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Material" />
-      <TableView layoutX="231.0" layoutY="138.0" prefHeight="200.0" prefWidth="131.0">
+      <TableView fx:id="TableView" layoutX="231.0" layoutY="138.0" prefHeight="200.0" prefWidth="131.0">
         <columns>
-          <TableColumn fx:id="inventoryTableView" prefWidth="130.0" text="Inventory" />
+          <TableColumn fx:id="inventoryTC" prefWidth="130.0" text="Inventory" />
         </columns>
       </TableView>
-      <TableView layoutX="386.0" layoutY="138.0" prefHeight="200.0" prefWidth="200.0">
+      <TableView fx:id="AllocationsTableView" layoutX="386.0" layoutY="138.0" prefHeight="200.0" prefWidth="200.0">
         <columns>
-          <TableColumn fx:id="allocationsTableView" prefWidth="199.0" text="Allocations" />
+          <TableColumn fx:id="allocationsTC" prefWidth="199.0" text="Allocations" />
         </columns>
       </TableView>
    </children>

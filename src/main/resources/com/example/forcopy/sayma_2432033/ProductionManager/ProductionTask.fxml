@@ -9,11 +9,10 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Text?>
 
-
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.forcopy.Sayma_2432033.ProductionManager.ProductionTaskController">
+<AnchorPane prefHeight="400.0" prefWidth="819.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.forcopy.Sayma_2432033.ProductionManager.ProductionTaskController">
    <children>
       <ComboBox fx:id="selectBatchCMB" layoutX="418.0" layoutY="100.0" prefWidth="150.0" />
-      <TextArea fx:id="instructionsTA" layoutX="380.0" layoutY="173.0" prefHeight="200.0" prefWidth="200.0" />
+      <TextArea fx:id="instructionsTA" layoutX="597.0" layoutY="173.0" prefHeight="200.0" prefWidth="200.0" />
       <DatePicker fx:id="deadlineLocalDate" layoutX="64.0" layoutY="17.0" />
       <Button layoutX="43.0" layoutY="71.0" mnemonicParsing="false" onAction="#assignTaskButton" text="Assign Task" />
       <ComboBox fx:id="taskTypeCMB" layoutX="418.0" layoutY="58.0" prefWidth="150.0" />
@@ -21,14 +20,23 @@
       <Text layoutX="343.0" layoutY="117.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Select Batch" />
       <Text layoutX="380.0" layoutY="34.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Team" />
       <Text layoutX="354.0" layoutY="75.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Task Type" />
-      <Text layoutX="312.0" layoutY="186.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Instructions" />
-      <TableView fx:id="taskTableView" layoutX="64.0" layoutY="173.0" prefHeight="200.0" prefWidth="200.0">
-        <columns>
-          <TableColumn prefWidth="199.0" text="Assigned Tasks" />
-        </columns>
-      </TableView>
+      <Text layoutX="597.0" layoutY="164.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Instructions" />
       <Button layoutX="164.0" layoutY="100.0" mnemonicParsing="false" onAction="#clearButton" text="Clear" />
       <Button layoutX="43.0" layoutY="109.0" mnemonicParsing="false" onAction="#updateButton" text="Update" />
       <Text layoutX="17.0" layoutY="34.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Deadline" wrappingWidth="64.11328125" />
+      <TableView layoutX="-253.0" layoutY="-49.0" prefHeight="200.0" prefWidth="200.0">
+        <columns>
+          <TableColumn prefWidth="75.0" text="C1" />
+          <TableColumn prefWidth="75.0" text="C2" />
+        </columns>
+      </TableView>
+      <TableView fx:id="TableView" layoutX="43.0" layoutY="173.0" prefHeight="200.0" prefWidth="371.0">
+        <columns>
+          <TableColumn fx:id="taskIdTC" prefWidth="75.0" text="Task Id" />
+          <TableColumn fx:id="taskTypeTC" prefWidth="75.0" text="Task Type" />
+            <TableColumn fx:id="assignedTeamTC" prefWidth="126.0" text="Assigned Team" />
+            <TableColumn fx:id="deadlineTC" prefWidth="94.0" text="Deadline" />
+        </columns>
+      </TableView>
    </children>
 </AnchorPane>
