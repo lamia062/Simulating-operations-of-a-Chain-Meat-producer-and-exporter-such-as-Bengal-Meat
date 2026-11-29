@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.forcopy.LoginController">
+   <children>
+      <Label layoutX="300.0" layoutY="139.0" text="User:" />
+      <Label layoutX="300.0" layoutY="204.0" text="Password:" />
+      <TextField fx:id="userTF" layoutX="356.0" layoutY="135.0" />
+      <PasswordField fx:id="passwordPF" layoutX="369.0" layoutY="200.0" />
+      <Button layoutX="153.0" layoutY="64.0" mnemonicParsing="false" onAction="#loginOA" text="Login" />
+   </children>
+</AnchorPane>

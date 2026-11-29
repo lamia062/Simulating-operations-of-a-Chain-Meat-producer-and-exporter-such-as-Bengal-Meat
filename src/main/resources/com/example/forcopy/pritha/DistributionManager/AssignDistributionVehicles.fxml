@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="448.0" prefWidth="654.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.forcopy.pritha.DistributionManager.AssignDistributionVehiclesController">
+   <children>
+      <Label layoutX="232.0" layoutY="21.0" prefHeight="27.0" prefWidth="212.0" text="AssignDistributionVehicles">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Button layoutX="370.0" layoutY="200.0" mnemonicParsing="false" onAction="#updateAssignmentOA" text="Update Assignment" />
+      <Label layoutX="10.0" layoutY="126.0" prefHeight="19.0" prefWidth="96.0" text="Vehicle number:" />
+      <TableView fx:id="tableView" layoutX="8.0" layoutY="258.0" prefHeight="200.0" prefWidth="638.0">
+         <columns>
+            <TableColumn fx:id="assignmentIdTC" prefWidth="93.0" text="Assignment Id" />
+            <TableColumn fx:id="vehicleNumberTC" prefWidth="183.0" text="Vehicle Number" />
+            <TableColumn fx:id="vehicleTypeTC" prefWidth="190.0" text="Vehicle Type" />
+            <TableColumn fx:id="driverNameTC" minWidth="0.0" prefWidth="171.0" text="Driver Name" />
+         </columns>
+      </TableView>
+      <Button layoutX="169.0" layoutY="200.0" mnemonicParsing="false" onAction="#assignVehicleOA" text="Assign Vehicle" />
+      <Button layoutX="294.0" layoutY="204.0" mnemonicParsing="false" onAction="#searchOA" text="Search " />
+      <Label layoutX="14.0" layoutY="68.0" prefHeight="17.0" prefWidth="87.0" text="Assignment id:" />
+      <TextField fx:id="AssignmentIdTF" layoutX="94.0" layoutY="64.0" />
+      <Label layoutX="321.0" layoutY="68.0" text="Vehicle status:" />
+      <ComboBox fx:id="vehicleStatusCB" layoutX="416.0" layoutY="64.0" prefWidth="150.0" />
+      <ComboBox fx:id="vehicleNumberCB" layoutX="101.0" layoutY="123.0" prefWidth="150.0" />
+   </children>
+</AnchorPane>

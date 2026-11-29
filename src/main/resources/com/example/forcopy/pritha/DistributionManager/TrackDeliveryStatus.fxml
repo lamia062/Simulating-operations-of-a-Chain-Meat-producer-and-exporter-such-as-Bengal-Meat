@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="448.0" prefWidth="654.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.forcopy.pritha.DistributionManager.TrackDeliveryStatusController">
+   <children>
+      <Label layoutX="232.0" layoutY="21.0" prefHeight="27.0" prefWidth="174.0" text="TrackDeliveryStatus">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Button layoutX="371.0" layoutY="200.0" mnemonicParsing="false" onAction="#searchOA" text="Search" />
+      <Label layoutX="14.0" layoutY="126.0" prefHeight="19.0" prefWidth="107.0" text="Delivery date:" />
+      <TableView fx:id="tableView" layoutX="8.0" layoutY="258.0" prefHeight="200.0" prefWidth="638.0">
+         <columns>
+            <TableColumn fx:id="orderIdTC" prefWidth="93.0" text="order Id" />
+            <TableColumn fx:id="driverNameTC" prefWidth="153.0" text="Driver Name" />
+            <TableColumn fx:id="deliveryDateTC" prefWidth="94.0" text="Delivery Date" />
+            <TableColumn fx:id="vehicleNumberTC" minWidth="0.0" prefWidth="166.0" text="Vehicle Number" />
+            <TableColumn fx:id="deliveryStatusTC" prefWidth="131.0" text="Delivery Status" />
+         </columns>
+      </TableView>
+      <Label layoutX="352.0" layoutY="68.0" prefHeight="17.0" prefWidth="107.0" text="Delivery id:" />
+      <Button layoutX="204.0" layoutY="200.0" mnemonicParsing="false" onAction="#refreshOA" text="Refresh" />
+      <Button layoutX="279.0" layoutY="200.0" mnemonicParsing="false" onAction="#truckStatusOA" text="Truck status" />
+      <ComboBox fx:id="deliveryStatusCB" layoutX="110.0" layoutY="64.0" prefWidth="150.0" />
+      <Label layoutX="14.0" layoutY="68.0" prefHeight="17.0" prefWidth="87.0" text="Delivery status:" />
+      <TextField fx:id="deliveryIdTF" layoutX="433.0" layoutY="64.0" />
+      <DatePicker fx:id="deliveryDateDP" layoutX="94.0" layoutY="123.0" />
+   </children>
+</AnchorPane>

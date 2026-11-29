@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="448.0" prefWidth="654.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.forcopy.pritha.ViewCustomerFeedbackController">
+   <children>
+      <Label layoutX="230.0" layoutY="14.0" prefHeight="27.0" prefWidth="209.0" text="ViewCustomerFeedback">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Button layoutX="159.0" layoutY="187.0" mnemonicParsing="false" onAction="#searchOA" text="Search" />
+      <Label layoutX="14.0" layoutY="67.0" prefHeight="19.0" prefWidth="107.0" text="Feedback date:" />
+      <TableView fx:id="tableView" layoutX="8.0" layoutY="258.0" prefHeight="200.0" prefWidth="638.0">
+         <columns>
+            <TableColumn fx:id="FeedbackIdTC" prefWidth="93.0" text="Feedback Id" />
+            <TableColumn fx:id="customerTC" prefWidth="219.0" text="Customer Name" />
+            <TableColumn fx:id="ratingTC" prefWidth="155.0" text="Rating" />
+            <TableColumn fx:id="feedbackDateTC" minWidth="0.0" prefWidth="170.0" text="Feedback Date" />
+         </columns>
+      </TableView>
+      <Label layoutX="14.0" layoutY="119.0" prefHeight="17.0" prefWidth="107.0" text="Feedback rating:" />
+      <Button layoutX="260.0" layoutY="187.0" mnemonicParsing="false" onAction="#viewDetailsOA" text="View details" />
+      <Button layoutX="373.0" layoutY="187.0" mnemonicParsing="false" onAction="#clearOA" text="Clear" />
+      <ComboBox fx:id="feedbackRatingCB" layoutX="110.0" layoutY="115.0" prefWidth="150.0" />
+      <Label layoutX="327.0" layoutY="68.0" text="Customer Name:" />
+      <TextField fx:id="customerNameTC" layoutX="433.0" layoutY="64.0" />
+      <DatePicker fx:id="feedbackDateDP" layoutX="93.0" layoutY="64.0" />
+   </children>
+</AnchorPane>

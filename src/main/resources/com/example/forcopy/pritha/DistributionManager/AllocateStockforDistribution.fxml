@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="448.0" prefWidth="654.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.forcopy.pritha.DistributionManager.AllocateStockforDistributionController">
+   <children>
+      <Label layoutX="216.0" layoutY="22.0" prefHeight="27.0" prefWidth="244.0" text="AllocateStockforDistribution">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Button layoutX="301.0" layoutY="200.0" mnemonicParsing="false" onAction="#searchOA" text="Search" />
+      <Label layoutX="10.0" layoutY="126.0" prefHeight="19.0" prefWidth="96.0" text="Product name:" />
+      <TableView fx:id="tableView" layoutX="8.0" layoutY="258.0" prefHeight="200.0" prefWidth="638.0">
+         <columns>
+            <TableColumn fx:id="allocationIDTC" prefWidth="93.0" text="Allocation ID" />
+            <TableColumn fx:id="allocationQuantityTC" prefWidth="183.0" text="Allocation Quantity" />
+            <TableColumn fx:id="distributionDateTC" prefWidth="190.0" text="Distribution Date" />
+            <TableColumn fx:id="allocationStatusTC" minWidth="0.0" prefWidth="171.0" text="Allocation Status" />
+         </columns>
+      </TableView>
+      <Button layoutX="169.0" layoutY="200.0" mnemonicParsing="false" onAction="#allocateStockOA" text="Allocate stock" />
+      <Button layoutX="397.0" layoutY="200.0" mnemonicParsing="false" onAction="#updateAllocationOA" text="Update allocation" />
+      <Label layoutX="14.0" layoutY="68.0" prefHeight="17.0" prefWidth="87.0" text="Allocation id:" />
+      <TextField fx:id="allocationIdTF" layoutX="94.0" layoutY="64.0" />
+      <Label layoutX="321.0" layoutY="68.0" text="Available stock:" />
+      <ComboBox fx:id="productNameCB" layoutX="101.0" layoutY="123.0" prefWidth="150.0" />
+      <TextField fx:id="availableStockTF" layoutX="415.0" layoutY="64.0" />
+      <Label layoutX="317.0" layoutY="127.0" text="Distribution date:" />
+      <DatePicker fx:id="distributionDateDP" layoutX="420.0" layoutY="123.0" />
+   </children>
+</AnchorPane>
