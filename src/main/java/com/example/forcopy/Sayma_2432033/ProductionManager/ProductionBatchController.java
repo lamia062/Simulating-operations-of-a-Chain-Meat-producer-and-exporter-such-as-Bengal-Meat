@@ -1,7 +1,6 @@
 package com.example.forcopy.Sayma_2432033.ProductionManager;
 
-import com.example.Model.ProductionBatch;
-import javafx.beans.Observable;
+import com.example.modelClass.ProductionBatch;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 import javafx.event.ActionEvent;
@@ -9,8 +8,6 @@ import javafx.scene.control.*;
 import javafx.scene.control.cell.PropertyValueFactory;
 
 import java.time.LocalDate;
-
-import static javafx.scene.input.KeyCode.O;
 
 public class ProductionBatchController {
     @javafx.fxml.FXML

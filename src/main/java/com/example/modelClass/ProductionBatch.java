@@ -1,4 +1,4 @@
-package com.example.Model;
+package com.example.modelClass;
 
 import java.time.LocalDate;
 import java.util.Objects;
