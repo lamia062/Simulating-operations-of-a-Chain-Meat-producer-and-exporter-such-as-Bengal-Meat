@@ -1,14 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.forcopy.Sayma_2432033.ProcessingSupervisor.ProcessingScheduleController"
-            prefHeight="400.0" prefWidth="600.0">
 
+<AnchorPane prefHeight="455.0" prefWidth="1022.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.forcopy.Sayma_2432033.ProcessingSupervisor.ProcessingScheduleController">
+   <children>
+      <Text layoutX="414.0" layoutY="106.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Status" />
+      <TextField layoutX="136.0" layoutY="18.0" />
+      <DatePicker layoutX="827.0" layoutY="64.0" />
+      <DatePicker layoutX="827.0" layoutY="18.0" />
+      <TextField layoutX="136.0" layoutY="52.0" />
+      <TextArea fx:id="descriptionTA" layoutX="54.0" layoutY="142.0" prefHeight="200.0" prefWidth="200.0" />
+      <TableView fx:id="TableView" layoutX="306.0" layoutY="150.0" prefHeight="200.0" prefWidth="701.0">
+        <columns>
+          <TableColumn prefWidth="99.0" text="C1" />
+          <TableColumn prefWidth="103.0" text="C2" />
+            <TableColumn minWidth="8.0" prefWidth="142.0" text="C1" />
+            <TableColumn prefWidth="139.0" text="C1" />
+            <TableColumn prefWidth="101.0" text="C1" />
+            <TableColumn minWidth="0.0" prefWidth="116.0" text="C1" />
+        </columns>
+      </TableView>
+      <ComboBox layoutX="456.0" layoutY="52.0" prefWidth="150.0" />
+      <ComboBox layoutX="456.0" layoutY="89.0" prefWidth="150.0" />
+      <ComboBox layoutX="456.0" layoutY="18.0" prefWidth="150.0" />
+      <Text layoutX="72.0" layoutY="35.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Schedule Id" />
+      <Text layoutX="416.0" layoutY="39.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Batch" />
+      <Text layoutX="412.0" layoutY="69.0" strokeType="OUTSIDE" strokeWidth="0.0" text="worker" />
+      <Text layoutX="103.0" layoutY="69.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Shift" />
+      <Text layoutX="768.0" layoutY="35.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Start Date" />
+      <Text layoutX="770.0" layoutY="81.0" strokeType="OUTSIDE" strokeWidth="0.0" text="End Date" />
+      <Text layoutX="54.0" layoutY="138.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Description" />
+   </children>
 </AnchorPane>
