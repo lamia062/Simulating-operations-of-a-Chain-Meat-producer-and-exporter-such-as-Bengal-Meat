@@ -14,7 +14,7 @@ public class RetailshopmanagerDashboardController
 
     @javafx.fxml.FXML
     public void processCustomerOrdersOA(ActionEvent actionEvent) {
-        SceneSwitcher.switchScene(actionEvent, "/com/example/forcopy/pritha/ProcessCustomerOrder.fxml", "Process Customer Order");Process Customer Order");
+        SceneSwitcher.switchScene(actionEvent, "/com/example/forcopy/pritha/ProcessCustomerOrder.fxml", "Process Customer Order");
     }
 
     @javafx.fxml.FXML
@@ -34,18 +34,21 @@ public class RetailshopmanagerDashboardController
 
     @javafx.fxml.FXML
     public void manageRetailProductCatalogOA(ActionEvent actionEvent) {
-
+        SceneSwitcher.switchScene(actionEvent, "/com/example/forcopy/pritha/ManageRetailProductCatalog.fxml", "Manage Retail Product Catalog");
     }
 
     @javafx.fxml.FXML
     public void viewRetailInventoryOA(ActionEvent actionEvent) {
+        SceneSwitcher.switchScene(actionEvent, "/com/example/forcopy/pritha/viewRetailnventory.fxml", "View Retail Inventory");
     }
 
     @javafx.fxml.FXML
     public void manageCustomerOrdersOA(ActionEvent actionEvent) {
+        SceneSwitcher.switchScene(actionEvent, "/com/example/forcopy/pritha/ManageCustomerOrder.fxml", "Manage Customer Orders");
     }
 
     @javafx.fxml.FXML
     public void generateDailySalesReportOA(ActionEvent actionEvent) {
+        SceneSwitcher.switchScene(actionEvent, "/com/example/forcopy/pritha/GenerateDailySalesReport.fxml", "Generate Daily Sales Report");
     }
 }
