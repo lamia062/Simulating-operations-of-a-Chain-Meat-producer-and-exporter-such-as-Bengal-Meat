@@ -1,14 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.forcopy.Sayma_2432033.ProductionManager.ProductionCapacityController"
-            prefHeight="400.0" prefWidth="600.0">
 
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.forcopy.Sayma_2432033.ProductionManager.ProductionCapacityController">
+   <children>
+      <DatePicker fx:id="productionDateLocalDate" layoutX="375.0" layoutY="29.0" />
+      <ComboBox fx:id="facilityCMB" layoutX="399.0" layoutY="69.0" prefWidth="150.0" />
+      <TextField fx:id="totalCapacityTF" layoutX="112.0" layoutY="42.0" />
+      <Button layoutX="293.0" layoutY="188.0" mnemonicParsing="false" onAction="#refreshButton" text="Refresh" />
+      <Text layoutX="278.0" layoutY="46.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Production Date" />
+      <Text layoutX="23.0" layoutY="55.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Total Capacity" />
+      <Text layoutX="21.0" layoutY="86.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Schedule Load" />
+      <TextField fx:id="scheduleLoadTF" layoutX="112.0" layoutY="69.0" />
+      <Text layoutX="44.0" layoutY="111.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Utilization" />
+      <Text layoutX="357.0" layoutY="86.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Facility" />
+      <Button layoutX="132.0" layoutY="188.0" mnemonicParsing="false" onAction="#calculateButton" text="Calculate" />
+      <TextField fx:id="utilizationTf" layoutX="112.0" layoutY="94.0" />
+   </children>
 </AnchorPane>
