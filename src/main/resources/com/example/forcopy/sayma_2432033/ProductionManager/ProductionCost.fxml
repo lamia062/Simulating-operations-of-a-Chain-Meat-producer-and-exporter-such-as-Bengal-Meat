@@ -1,14 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.forcopy.Sayma_2432033.ProductionManager.ProductionCostController"
-            prefHeight="400.0" prefWidth="600.0">
 
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.forcopy.Sayma_2432033.ProductionManager.ProductionCostController">
+   <children>
+      <ComboBox fx:id="batchCMB" layoutX="95.0" layoutY="28.0" prefWidth="150.0" />
+      <TextField fx:id="laborCostTF" layoutX="96.0" layoutY="101.0" />
+      <Text layoutX="58.0" layoutY="45.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Batch" />
+      <Text layoutX="326.0" layoutY="45.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Expense Date" />
+      <Text layoutX="34.0" layoutY="181.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Description" />
+      <DatePicker fx:id="expenseDateLocalDate" layoutX="400.0" layoutY="28.0" />
+      <Button layoutX="310.0" layoutY="93.0" mnemonicParsing="false" onAction="#calculateButton" text="Calculate" />
+      <Text layoutX="23.0" layoutY="78.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Material Cost" />
+      <TextField fx:id="materialCostTF" layoutX="96.0" layoutY="64.0" />
+      <Text layoutX="36.0" layoutY="118.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Labor Cost" />
+      <Text layoutX="37.0" layoutY="146.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Total Cost" />
+      <TextField fx:id="totalCostTF" layoutX="96.0" layoutY="129.0" />
+      <TextArea fx:id="decriptionTextArea" layoutX="100.0" layoutY="168.0" prefHeight="200.0" prefWidth="200.0" />
+      <Button layoutX="380.0" layoutY="93.0" mnemonicParsing="false" onAction="#saveButton" text="Save" />
+      <Button layoutX="429.0" layoutY="93.0" mnemonicParsing="false" onAction="#clearButton" text="Clear" />
+      <TableView layoutX="343.0" layoutY="168.0" prefHeight="200.0" prefWidth="200.0">
+        <columns>
+          <TableColumn fx:id="costRecordsTableVIew" prefWidth="199.0" text="Cost Records" />
+        </columns>
+      </TableView>
+   </children>
 </AnchorPane>

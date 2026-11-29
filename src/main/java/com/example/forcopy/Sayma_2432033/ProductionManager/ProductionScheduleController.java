@@ -1,5 +1,12 @@
 package com.example.forcopy.Sayma_2432033.ProductionManager;
 
+import com.example.Model.ProductionSchedule;
+import javafx.event.ActionEvent;
+import javafx.scene.control.DatePicker;
+import javafx.scene.control.TableColumn;
+import javafx.scene.control.TableView;
+import javafx.scene.control.TextField;
+
 public class ProductionScheduleController
 {
     @javafx.fxml.FXML
@@ -19,7 +26,7 @@ public class ProductionScheduleController
     @javafx.fxml.FXML
     private DatePicker productionDateLocalDate;
     @javafx.fxml.FXML
-    private TableView TableView;
+    private TableView <ProductionSchedule>TableView;
 
     @javafx.fxml.FXML
     public void initialize() {

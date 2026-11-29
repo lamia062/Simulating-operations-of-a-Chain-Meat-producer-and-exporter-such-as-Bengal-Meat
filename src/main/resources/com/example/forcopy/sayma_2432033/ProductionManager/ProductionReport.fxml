@@ -1,14 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.forcopy.Sayma_2432033.ProductionManager.ProductionReportController"
-            prefHeight="400.0" prefWidth="600.0">
 
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.forcopy.Sayma_2432033.ProductionManager.ProductionReportController">
+   <children>
+      <Text layoutX="75.0" layoutY="90.0" strokeType="OUTSIDE" strokeWidth="0.0" text="End Date" />
+      <Text layoutX="73.0" layoutY="53.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Start Date" />
+      <ComboBox fx:id="batchCMB" layoutX="436.0" layoutY="28.0" prefWidth="150.0" />
+      <Button layoutX="158.0" layoutY="200.0" mnemonicParsing="false" onAction="#exportButton" text="Export" />
+      <DatePicker fx:id="startDateLocalDate" layoutX="133.0" layoutY="36.0" />
+      <TextArea fx:id="reportSummaryTextArea" layoutX="269.0" layoutY="172.0" prefHeight="200.0" prefWidth="200.0" />
+      <ComboBox fx:id="scheduleCMB" layoutX="436.0" layoutY="121.0" prefWidth="150.0" />
+      <ComboBox fx:id="reportTypeCMB" layoutX="436.0" layoutY="74.0" prefWidth="150.0" />
+      <Text layoutX="271.0" layoutY="168.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Report Summary" />
+      <Text layoutX="386.0" layoutY="138.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Schedule" />
+      <Text layoutX="360.0" layoutY="91.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Report Type" wrappingWidth="72.90234375" />
+      <Text layoutX="396.0" layoutY="45.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Batch" />
+      <DatePicker fx:id="endDateLocalDate" layoutX="133.0" layoutY="73.0" />
+      <Button layoutX="102.0" layoutY="200.0" mnemonicParsing="false" onAction="#clearButton" text="Clear" />
+      <Button layoutX="23.0" layoutY="200.0" mnemonicParsing="false" onAction="#generateButton" text="Generate" />
+   </children>
 </AnchorPane>
