@@ -1,11 +1,16 @@
 package com.example.forcopy.pritha;
 
+import javafx.collections.FXCollections;
+import javafx.collections.ObservableList;
 import javafx.event.ActionEvent;
+import javafx.fxml.FXML;
 import javafx.scene.control.ComboBox;
 import javafx.scene.control.TableColumn;
 import javafx.scene.control.TableView;
 import javafx.scene.control.TextField;
 import javafx.scene.control.cell.PropertyValueFactory;
+
+import java.time.LocalDate;
 
 public class ManageProductAvailabilityController
 {
@@ -27,8 +32,10 @@ public class ManageProductAvailabilityController
     private TableColumn<ManageProductAvailabilityProcessor, Integer> productIdTC;
     @javafx.fxml.FXML
     private ComboBox<String> availabilityStatusCB;
+    private final ObservableList<ManageProductAvailabilityProcessor> productList =
+            FXCollections.observableArrayList();
 
-    @javafx.fxml.FXML
+    @FXML
     public void initialize() {
 
         categoryCB.getItems().addAll("Beef", "Chicken", "Mutton", "Processed Meat");
@@ -38,18 +45,34 @@ public class ManageProductAvailabilityController
         productNameTC.setCellValueFactory(new PropertyValueFactory<>("product_name"));
         categoryTC.setCellValueFactory(new PropertyValueFactory<>("category"));
         UpdatedTC.setCellValueFactory(new PropertyValueFactory<>("last_updated"));
-
+        tableView.setItems(productList);
     }
 
-    @javafx.fxml.FXML
-    public void resetOA(ActionEvent actionEvent) {
-    }
-
-    @javafx.fxml.FXML
-    public void searchOA(ActionEvent actionEvent) {
-    }
-
-    @javafx.fxml.FXML
+    @FXML
     public void updateOA(ActionEvent actionEvent) {
+        ManageProductAvailabilityProcessor row = tableView.getSelectionModel().getSelectedItem();
+        if (row == null) return;
+        row.setProduct_name(productNameTF.getText());
+        row.setCategory(categoryCB.getValue());
+        row.setAvailability_status(availabilityStatusCB.getValue());
+        row.setLast_updated(LocalDate.now().toString());
+        tableView.refresh();
+    }
+
+    @FXML
+    public void searchOA(ActionEvent actionEvent) {
+        String name = productNameTF.getText().trim().toLowerCase();
+        if (name.isEmpty()) return;
+        tableView.setItems(productList.filtered(
+                r -> r.getProduct_name().toLowerCase().contains(name)));
+    }
+
+    @FXML
+    public void resetOA(ActionEvent actionEvent) {
+        tableView.setItems(productList);
+        productNameTF.clear();
+        lastUpdatedTC.clear();
+        categoryCB.getSelectionModel().clearSelection();
+        availabilityStatusCB.getSelectionModel().clearSelection();
     }
 }

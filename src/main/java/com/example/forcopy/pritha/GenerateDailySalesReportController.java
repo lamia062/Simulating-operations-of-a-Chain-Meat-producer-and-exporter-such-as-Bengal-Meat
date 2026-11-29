@@ -1,6 +1,9 @@
 package com.example.forcopy.pritha;
 
+import javafx.collections.FXCollections;
+import javafx.collections.ObservableList;
 import javafx.event.ActionEvent;
+import javafx.fxml.FXML;
 import javafx.scene.control.*;
 import javafx.scene.control.cell.PropertyValueFactory;
 
@@ -27,7 +30,11 @@ public class GenerateDailySalesReportController
     @javafx.fxml.FXML
     private DatePicker reportDateDP;
 
-    @javafx.fxml.FXML
+
+    private final ObservableList<GenerateDailySalesReportProcessor> reportList =
+            FXCollections.observableArrayList();
+
+    @FXML
     public void initialize() {
 
         paymentMethodCB.getItems().addAll("Cash", "Card", "Bkash", "Nagad");
@@ -36,18 +43,27 @@ public class GenerateDailySalesReportController
         saleDateTC.setCellValueFactory(new PropertyValueFactory<>("sale_date"));
         productNameTC.setCellValueFactory(new PropertyValueFactory<>("product_name"));
         totalAmountTC.setCellValueFactory(new PropertyValueFactory<>("total_amount"));
-
+        tableView.setItems(reportList);
     }
 
-    @javafx.fxml.FXML
-    public void exportReportOA(ActionEvent actionEvent) {
-    }
-
-    @javafx.fxml.FXML
+    @FXML
     public void generateReportOA(ActionEvent actionEvent) {
+        if (reportDateDP.getValue() == null || paymentMethodCB.getValue() == null) return;
+        reportList.add(new GenerateDailySalesReportProcessor(
+                reportDateDP.getValue().toString(),
+                Integer.parseInt(totalOrderTC.getText().trim()),
+                Double.parseDouble(totalSalesTF.getText().trim()),
+                paymentMethodCB.getValue(),
+                0.0, "", "", reportDateDP.getValue()));
     }
 
-    @javafx.fxml.FXML
-    public void clearOA(ActionEvent actionEvent) {
+    @FXML
+    public void exportReportOA(ActionEvent actionEvent) {
+        var row = tableView.getSelectionModel().getSelectedItem();
+        if (row == null) return;
+        new Alert(Alert.AlertType.INFORMATION, "Date: " + row.getReport_date()
+                + "\nOrders: " + row.getTotal_orders()
+                + "\nSales: " + row.getTotal_sales()
+                + "\nPayment: " + row.getPayment_method()).showAndWait();
     }
 }

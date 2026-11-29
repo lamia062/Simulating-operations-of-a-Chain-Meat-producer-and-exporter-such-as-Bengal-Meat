@@ -36,8 +36,10 @@ public class CheckStockAvailabilitysController
 
     @FXML
     public void initialize() {
+
         categoryCB.getItems().addAll("Beef", "Chicken", "Mutton", "Processed Meat");
         stockStatusCB.getItems().addAll("Available", "Low Stock", "Out of Stock");
+
         productIdTC.setCellValueFactory(new PropertyValueFactory<>("product_id"));
         productNameTC.setCellValueFactory(new PropertyValueFactory<>("product_name"));
         categoryTC.setCellValueFactory(new PropertyValueFactory<>("category"));

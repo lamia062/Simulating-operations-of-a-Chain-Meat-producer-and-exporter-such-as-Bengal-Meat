@@ -36,7 +36,6 @@ public class viewconfirmedRetailandExportStockRequestsController
     @javafx.fxml.FXML
     public void initialize() {
 
-
         requestTypeCB.getItems().addAll("Retail", "Export");
 
         requestIdTC.setCellValueFactory(new PropertyValueFactory<>("request_id"));

@@ -1,6 +1,9 @@
 package com.example.forcopy.pritha;
 
+import javafx.collections.FXCollections;
+import javafx.collections.ObservableList;
 import javafx.event.ActionEvent;
+import javafx.fxml.FXML;
 import javafx.scene.control.*;
 import javafx.scene.control.cell.PropertyValueFactory;
 
@@ -23,9 +26,11 @@ public class ManageCustomerOrderController
     @javafx.fxml.FXML
     private TableColumn<ManageCustomerOrderProcessor, Integer> orderIdTC;
 
-    @javafx.fxml.FXML
-    public void initialize() {
+    private final ObservableList<ManageCustomerOrderProcessor> orderList =
+            FXCollections.observableArrayList();
 
+    @FXML
+    public void initialize() {
 
         orderStatusCB.getItems().addAll("Pending", "Confirmed", "Processing", "Completed", "Cancelled");
 
@@ -33,18 +38,32 @@ public class ManageCustomerOrderController
         customerNameTC.setCellValueFactory(new PropertyValueFactory<>("customer_name"));
         totalAmountTC.setCellValueFactory(new PropertyValueFactory<>("total_amount"));
         orderDateTC.setCellValueFactory(new PropertyValueFactory<>("order_date"));
-
+        tableView.setItems(orderList);
     }
 
-    @javafx.fxml.FXML
+    @FXML
     public void updateOrderOA(ActionEvent actionEvent) {
+        var row = tableView.getSelectionModel().getSelectedItem();
+        if (row == null) return;
+        row.setCustomer_name(customerNameTF.getText());
+        row.setOrder_date(orderDateDP.getValue().toString());
+        row.setOrder_status(orderStatusCB.getValue());
+        tableView.refresh();
     }
 
-    @javafx.fxml.FXML
-    public void resetOA(ActionEvent actionEvent) {
-    }
-
-    @javafx.fxml.FXML
+    @FXML
     public void searchOrderOA(ActionEvent actionEvent) {
+        String name = customerNameTF.getText().trim().toLowerCase();
+        if (name.isEmpty()) return;
+        tableView.setItems(orderList.filtered(
+                r -> r.getCustomer_name().toLowerCase().contains(name)));
+    }
+
+    @FXML
+    public void resetOA(ActionEvent actionEvent) {
+        tableView.setItems(orderList);
+        customerNameTF.clear();
+        orderStatusCB.getSelectionModel().clearSelection();
+        orderDateDP.setValue(null);
     }
 }
