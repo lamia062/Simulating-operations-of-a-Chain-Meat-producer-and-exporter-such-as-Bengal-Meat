@@ -1,6 +1,6 @@
 package com.example.forcopy.Sayma_2432033.ProductionManager;
 
-import com.example.Model.ProductionCost;
+import com.example.modelClass.ProductionCost;
 import javafx.event.ActionEvent;
 import javafx.scene.control.*;
 

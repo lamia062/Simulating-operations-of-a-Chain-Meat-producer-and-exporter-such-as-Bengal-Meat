@@ -1,6 +1,6 @@
 package com.example.utils;
 
-import com.example.Model.ProductionBatch;
+import com.example.modelClass.ProductionBatch;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 

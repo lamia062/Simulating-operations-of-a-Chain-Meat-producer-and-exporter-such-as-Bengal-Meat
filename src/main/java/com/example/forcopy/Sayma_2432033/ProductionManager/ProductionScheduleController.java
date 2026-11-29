@@ -1,6 +1,6 @@
 package com.example.forcopy.Sayma_2432033.ProductionManager;
 
-import com.example.Model.ProductionSchedule;
+import com.example.modelClass.ProductionSchedule;
 import javafx.event.ActionEvent;
 import javafx.scene.control.DatePicker;
 import javafx.scene.control.TableColumn;

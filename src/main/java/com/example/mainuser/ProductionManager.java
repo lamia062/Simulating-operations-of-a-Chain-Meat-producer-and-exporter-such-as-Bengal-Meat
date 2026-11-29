@@ -1,4 +1,9 @@
 package com.example.mainuser;
 
-public class ProductionManager {
-}
+import com.example.User;
+
+public class ProductionManager extends User {
+        public ProductionManager (String userId, String password){
+            super(userId,password,"productionManager");
+        }
+    }

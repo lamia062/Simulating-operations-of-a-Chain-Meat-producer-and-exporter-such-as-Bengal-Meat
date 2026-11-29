@@ -1,6 +1,6 @@
 package com.example.forcopy.Sayma_2432033.ProductionManager;
 
-import com.example.Model.ProductionTask;
+import com.example.modelClass.ProductionTask;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 import javafx.event.ActionEvent;
