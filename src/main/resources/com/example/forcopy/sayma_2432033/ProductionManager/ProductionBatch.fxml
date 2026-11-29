@@ -9,18 +9,12 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Text?>
 
-
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.forcopy.Sayma_2432033.ProductionManager.ProductionBatchController">
+<AnchorPane prefHeight="400.0" prefWidth="966.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.forcopy.Sayma_2432033.ProductionManager.ProductionBatchController">
    <children>
       <Text layoutX="16.0" layoutY="133.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Production Type" />
       <TextField fx:id="plannedQuantityTF" layoutX="122.0" layoutY="60.0" />
       <DatePicker fx:id="productionScheduleLocalDate" layoutX="405.0" layoutY="14.0" />
       <ComboBox fx:id="productTypeCMB" layoutX="106.0" layoutY="164.0" prefWidth="150.0" />
-      <TableView fx:id="batchTableView" layoutX="386.0" layoutY="164.0" prefHeight="200.0" prefWidth="200.0">
-        <columns>
-          <TableColumn prefWidth="199.0" text="Batch Records" />
-        </columns>
-      </TableView>
       <Button layoutX="137.0" layoutY="264.0" mnemonicParsing="false" onAction="#clearButton" text="Clear" />
       <Text layoutX="31.0" layoutY="44.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Batch Id" />
       <Text layoutX="14.0" layoutY="77.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Planned Quantity" />
@@ -31,5 +25,14 @@
       <Button layoutX="271.0" layoutY="264.0" mnemonicParsing="false" onAction="#addButton" text="Add" />
       <Button layoutX="57.0" layoutY="264.0" mnemonicParsing="false" onAction="#updateButton" text="Update" />
       <Button layoutX="197.0" layoutY="264.0" mnemonicParsing="false" onAction="#deleteButton" text="Delete" />
+      <TableView fx:id="batchTableView" layoutX="373.0" layoutY="153.0" prefHeight="200.0" prefWidth="570.0">
+        <columns>
+          <TableColumn fx:id="batchIdTC" prefWidth="96.0" text="Batch Id" />
+          <TableColumn fx:id="batchDateTC" prefWidth="78.0" text="Batch Date" />
+            <TableColumn fx:id="productTypeTC" prefWidth="135.0" text="Product Type" />
+            <TableColumn fx:id="plannedQuantityTC" prefWidth="129.0" text="Planned Quantity" />
+            <TableColumn prefWidth="131.0" text="Schedule Id" />
+        </columns>
+      </TableView>
    </children>
 </AnchorPane>

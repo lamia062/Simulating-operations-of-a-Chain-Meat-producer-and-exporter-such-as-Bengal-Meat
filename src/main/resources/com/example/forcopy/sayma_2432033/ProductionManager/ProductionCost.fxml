@@ -10,7 +10,6 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Text?>
 
-
 <AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.forcopy.Sayma_2432033.ProductionManager.ProductionCostController">
    <children>
       <ComboBox fx:id="batchCMB" layoutX="95.0" layoutY="28.0" prefWidth="150.0" />
@@ -28,9 +27,9 @@
       <TextArea fx:id="decriptionTextArea" layoutX="100.0" layoutY="168.0" prefHeight="200.0" prefWidth="200.0" />
       <Button layoutX="380.0" layoutY="93.0" mnemonicParsing="false" onAction="#saveButton" text="Save" />
       <Button layoutX="429.0" layoutY="93.0" mnemonicParsing="false" onAction="#clearButton" text="Clear" />
-      <TableView layoutX="343.0" layoutY="168.0" prefHeight="200.0" prefWidth="200.0">
+      <TableView fx:id="tableView" layoutX="343.0" layoutY="168.0" prefHeight="200.0" prefWidth="200.0">
         <columns>
-          <TableColumn fx:id="costRecordsTableVIew" prefWidth="199.0" text="Cost Records" />
+          <TableColumn fx:id="costRecordsTC" prefWidth="199.0" text="Cost Records" />
         </columns>
       </TableView>
    </children>
