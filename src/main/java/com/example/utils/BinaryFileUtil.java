@@ -54,7 +54,7 @@ public class BinaryFileUtil {
 
                 }catch (Exception e){
                     ois.close();
-                    break
+                    break;
                 }
             }
         }catch (Exception e){
