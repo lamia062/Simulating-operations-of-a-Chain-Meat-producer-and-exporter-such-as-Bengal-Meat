@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.Akkhorik.ProcurementOfficerDashBoardController">
+   <children>
+      <Button layoutX="145.0" layoutY="42.0" mnemonicParsing="false" onAction="#ViewRegisteredLivestockSupplierOnAction" prefHeight="26.0" prefWidth="280.0" text="View Registered Livestock Suppliers" />
+      <Button layoutX="145.0" layoutY="94.0" mnemonicParsing="false" onAction="#CreateLivestockPurchaseOrdersOnAction" prefHeight="26.0" prefWidth="280.0" text="Create Livestock Purchase Orders" />
+      <Button layoutX="145.0" layoutY="138.0" mnemonicParsing="false" onAction="#ReviewLivestockAvailabilityOffersOnAction" prefHeight="26.0" prefWidth="280.0" text="Review Livestock Availability Offers" />
+      <Button layoutX="145.0" layoutY="180.0" mnemonicParsing="false" onAction="#ompareLivestockOnAction" prefHeight="26.0" prefWidth="280.0" text="Compare Livestock" />
+      <Button layoutX="145.0" layoutY="220.0" mnemonicParsing="false" onAction="#HealthCheckforLivestock" prefHeight="26.0" prefWidth="280.0" text="Health-check for Livestock" />
+      <Button layoutX="145.0" layoutY="262.0" mnemonicParsing="false" onAction="#SelectLivestockforPurchaseOnAction" prefHeight="26.0" prefWidth="280.0" text="Select Livestock for Purchase" />
+      <Button layoutX="145.0" layoutY="303.0" mnemonicParsing="false" onAction="#ConfirmLivestockDeliverySchedulesOnAction" prefHeight="26.0" prefWidth="280.0" text="Confirm Livestock Delivery Schedules" />
+   </children>
+</AnchorPane>
